@@ -1,0 +1,13 @@
+Hardy-Weinberg Equilibrium for 3-allele system
+p = 0.300, q = 0.400, r = 0.300
+
+Genotype frequencies:
+A1A1 = p^2 = 0.090
+A2A2 = q^2 = 0.160
+A3A3 = r^2 = 0.090
+A1A2 = 2pq = 0.240
+A1A3 = 2pr = 0.180
+A2A3 = 2qr = 0.240
+Sum = 1.000
+
+-> The sum is 1, so frequencies remain constant under HW equilibrium.
